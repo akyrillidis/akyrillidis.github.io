@@ -1457,3 +1457,8 @@ margin-left:1.5em;
   width: 100%;
 }
 
+
+/* Let the top bar grow when the tabs wrap below the logo, so they are never hidden under the content. */
+header { height: auto; min-height: 100px; }
+header:after { content: ""; display: block; clear: both; }
+@media screen and (max-width: 1000px) { header ul.navigation li { margin-left: 0.6em; } }
